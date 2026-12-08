@@ -16,8 +16,7 @@ supervisors, and an AI summary reports yield and failures.
 **AI Document Platform** — Python · FastAPI · pgvector · RAG · AI tool calling
 Upload documents and ask questions; answers are grounded in the documents with
 citations. Hybrid vector + full-text search, an AI agent with tools, and automated
-RAG evaluation. [Live demo](https://skyebeau.com/ai-document-platform/) ·
-[Source](https://github.com/leblancr/ai-document-platform)
+RAG evaluation. [Live demo](https://skyebeau.com/ai-document-platform/)
 
 **Crypto Realtime** — Elixir · Phoenix LiveView
 Live blockchain and crypto dashboard streaming new blocks and prices.
